@@ -1,0 +1,2 @@
+# Python 3.10+; install GPU-compatible torch/torchvision first on Colab.
+-e .[dev]

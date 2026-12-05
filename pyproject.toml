@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ceng481-vehicle-damage"
+version = "1.0.0"
+description = "CarDD image classification: scratch CNN versus ImageNet ResNet-18"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.6,<3", "torchvision>=0.21,<1", "numpy>=1.26,<3", "Pillow>=10,<14", "scikit-learn>=1.5,<2", "matplotlib>=3.9,<4", "gradio>=5.20,<6"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<9"]
+
+[project.scripts]
+vehicle-damage = "vehicle_damage.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

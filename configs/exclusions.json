@@ -1,0 +1,3 @@
+{
+  "train2017/000473.jpg": "Visual review confirmed the same scene and glass fracture pattern as val2017/000790.jpg, with brightness/color differences (dHash distance 2). Exclude training copy only; preserve validation image and original split assignments."
+}

@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "blank_input_message": true,
+  "real_checkpoint": true,
+  "upload": true,
+  "scores": true,
+  "gradcam": true,
+  "images": [
+    {
+      "width": 667,
+      "height": 1000
+    },
+    {
+      "width": 224,
+      "height": 224
+    },
+    {
+      "width": 28,
+      "height": 28
+    },
+    {
+      "width": 576,
+      "height": 576
+    },
+    {
+      "width": 150,
+      "height": 150
+    },
+    {
+      "width": 24,
+      "height": 24
+    }
+  ],
+  "results": [
+    "Tahmin: Göçük — model skoru %96.7\nGrad-CAM hedefi: Göçük. Renkli alanlar modelin odaklandığı bölgeleri gösterir; hasar sınırı değildir."
+  ],
+  "page_errors": [],
+  "report_broken_images": 0
+}

@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+data/
+runs/
+delivery/
+tmp/
+.cache/
+.ruff_cache/
+CarDD_release/
+*.pt
+*.pth
