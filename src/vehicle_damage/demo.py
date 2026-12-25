@@ -1,3 +1,5 @@
+"""Local Gradio demo that shows class scores and a Grad-CAM overlay."""
+
 import os
 import threading
 

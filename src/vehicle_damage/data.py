@@ -1,3 +1,5 @@
+"""Image preprocessing and the PyTorch dataset."""
+
 from pathlib import Path
 
 import numpy as np
