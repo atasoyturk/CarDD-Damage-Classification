@@ -1,3 +1,5 @@
+"""Grad-CAM heatmaps and their overlay on the input image."""
+
 import numpy as np
 import torch
 import torch.nn.functional as F

@@ -1,9 +1,9 @@
 import pytest
+from conftest import make_coco
 from PIL import Image
 
-from conftest import make_coco
-from vehicle_damage.demo import Predictor, build_demo
 from vehicle_damage.common import read_json, write_json
+from vehicle_damage.demo import Predictor, build_demo
 from vehicle_damage.evaluate import evaluate
 from vehicle_damage.prepare import prepare
 from vehicle_damage.report import report

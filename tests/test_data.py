@@ -3,9 +3,9 @@ import shutil
 
 import numpy as np
 import pytest
+from conftest import make_coco
 from PIL import Image
 
-from conftest import make_coco
 from vehicle_damage.common import read_json
 from vehicle_damage.data import DamageDataset, transform
 from vehicle_damage.prepare import prepare, verify_manifest_images

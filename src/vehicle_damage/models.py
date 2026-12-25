@@ -1,3 +1,5 @@
+"""The two compared models and their training phases."""
+
 from torch import nn
 from torchvision.models import ResNet18_Weights, resnet18
 

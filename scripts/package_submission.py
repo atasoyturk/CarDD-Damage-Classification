@@ -27,7 +27,6 @@ def main():
         "tests",
         "notebooks",
         "docs",
-        "checks",
     ]:
         paths.extend(
             p
@@ -37,12 +36,10 @@ def main():
     for name in [
         "README.md",
         "pyproject.toml",
-        "requirements.txt",
         "requirements-lock-cpu.txt",
         "requirements-lock-gpu.txt",
         "run_demo.ps1",
         ".gitignore",
-        "ceng481_project_proposal.pdf",
     ]:
         if (ROOT / name).is_file():
             paths.append(ROOT / name)

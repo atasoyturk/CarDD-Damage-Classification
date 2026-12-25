@@ -118,7 +118,7 @@ def report(manifest_path, runs, output):
     )
     parts += [
         f"<h1>Araç Hasarı Sınıflandırma</h1><p class='subtitle'>CENG481 · Sıfırdan CNN ve ResNet-18 Transfer Learning</p><p class='status'>{status}</p>",
-        "<p>Abdullah Oytun Dertli — 202111015 · Ata Soytürk — 202211063</p>",
+        "<p>Abdullah Oytun Dertli · Ata Soytürk</p>",
         "<h2>1. Amaç ve kapsam</h2><p>CarDD fotoğraflarındaki altı hasar türünün fotoğraf düzeyinde sınıflandırılması. "
         "Amaç, iki modelin davranışlarını ortak veri ve değerlendirme düzeninde karşılaştırmaktır. Nesne tespiti, hasar şiddeti, "
         "onarım maliyeti ve hasarsız sınıfı kapsam dışıdır.</p>",

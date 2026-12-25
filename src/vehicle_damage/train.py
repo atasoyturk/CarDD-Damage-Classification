@@ -1,3 +1,5 @@
+"""Configuration checks, the training loop and checkpoint loading."""
+
 import csv
 import platform
 import time
@@ -13,7 +15,6 @@ from .common import CLASSES, device_for, file_hash, read_json, seed_all, write_j
 from .data import DamageDataset, seed_worker
 from .metrics import calculate_metrics
 from .models import build_model, set_phase
-
 
 DEFAULTS = {
     "seed": 42,

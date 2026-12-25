@@ -1,3 +1,5 @@
+"""Command-line entry point for every project stage."""
+
 import argparse
 import json
 from pathlib import Path
@@ -50,8 +52,8 @@ def main():
     p.add_argument("--allow-smoke", action="store_true")
     args = parser.parse_args()
     if args.command == "prepare":
-        from .prepare import prepare
         from .common import read_json
+        from .prepare import prepare
 
         result = prepare(
             args.data_root,
@@ -75,9 +77,9 @@ def main():
                 args.manifest, args.output, args.model, cfg, args.data_root, args.smoke
             )
         else:
+            from .common import write_json
             from .evaluate import evaluate
             from .report import report
-            from .common import write_json
 
             output = Path(args.output)
             if output.exists() and any(output.iterdir()):

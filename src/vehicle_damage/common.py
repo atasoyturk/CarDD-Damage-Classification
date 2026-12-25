@@ -1,3 +1,5 @@
+"""Class names, file helpers and reproducibility settings shared by all modules."""
+
 import hashlib
 import json
 import random

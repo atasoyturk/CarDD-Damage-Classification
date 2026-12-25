@@ -1,3 +1,5 @@
+"""One-time test evaluation of a trained run, with predictions and Grad-CAM samples."""
+
 import csv
 from pathlib import Path
 
